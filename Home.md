@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=mb-ydt5x38Q
 
 Note that the RTC used is this
 https://www.fabtolab.com/DS1302-RTC-module
-I unsdertand the module thanks this tutorial on Assembler for mcu 8051
+I unsdertand the module thanks  to this tutorial on Assembler for mcu 8051
 http://salvador.maciashernandez.com/Escolares/AstraZeneca/DS1302/DS1302.html
 
 This project displays on a 16x2 screen time acquired from RTC module DS1302 and also 
